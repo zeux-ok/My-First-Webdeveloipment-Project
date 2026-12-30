@@ -1,20 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="This website gives info about some competitive exams in india." />
   <title>Exams Pulse</title>
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="navbar">
     <nav>
       <div class="nav-container">
-      <a href="index.html" class="brand-name">EXAM PULSE</a>
+      
+        <a href="index.html" id="logo">
+         EXAM<span id="highlights"> PULSE</span>
+        </a>
         <ul class="pages">
-        <li><a href="index.html">Home</a></></li>
-        <li><a href="#all-exams">All Exams</a></></li>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#all-exams">All Exams</a></li>
         <li> <a href="#compare">Comparison</a></li>
         <li><a href="#enquiries">Enquiries</a></li>
        </ul>
@@ -22,30 +28,40 @@
     </nav>
   </header>
   <main>
-    <h1>National Compititive Examinations</h1>
-  <p>National competitive exams in India are standardized, merit-based tests conducted across the country to select candidates for higher education, government jobs, and public sector roles. Most of these exams held by <a href="https://neet.nta.nic.in/">NTA</a>(National Test Agency)</p>
+    <h1 id="highlightsa">National Compititive Examinations</h1>
+  <p id="pix">National competitive exams in India are standardized, merit-based tests conducted across the country to select candidates for higher education, government jobs, and public sector roles. Most of these exams held by <a href="https://neet.nta.nic.in/">NTA</a>(National Test Agency)</p>
   
     <div class="form">
      <form class="student-info">
        <h2>Student Details</h2>
        <div>
           <label for="student-name">Student Name</label>
-       <input type="text" name="student-name" id="student-name" placeholder="Enter your name" required/>
+       </div>
+       <div>
+         <input type="text" name="student-name" id="student-name" placeholder="Enter your name" required/>
      </div>
        <div>
          <label for="asparent">Asparent Of</label>
-     <input type="text" name="asparent" id="asparent" placeholder="Enter the name of exam you preparing for" required>
+    </div>
+    <div>
+       <input type="text" name="asparent" id="asparent" placeholder="Enter the name of exam you preparing for" required>
     </div>
        <div>
          <label for="year">Shift's Year</label>
+       </div>
+    <div>
          <input type="number" name="year" id="year" placeholder="Enter the year of your shift" required/>
        </div>
        <div>
          <label for="presult">Result of Previous Board Exam</label>
+       </div>
+    <div>
          <input type="number" name="presult" id="presult" placeholder="Marks of your previous grade" />
        </div>
        <div>
          <label for="gender">Gender</label>
+       </div>
+    <div>
          <select name="gender" id="gender">
            <option value="male">Male</option>
            <option value="female">Female</option>
@@ -55,7 +71,7 @@
        <input type="checkbox" name="agree" id="agree" value="yes" required/>
      <label for="agree" >i give the autority to use my details for commercial use. </label>
        </div>
-       <button type="submit">Submit</button>
+       <button type="submit"id="btn">SUBMIT</button>
      </form>
   </div>
   
@@ -72,14 +88,14 @@
     <section id="all-exams">  
     <h2>Popular Exams</h2>
     <p>In India There are a many competitive exams are there but some of the most famous exams got listed below.</p>
-  <ul>
-    <li><a href="https://nta.gov.in/exams/neet/">NEET (UG) </a>– National Eligibility cum Entrance Test</li>
-    <li>JEE Main – Joint Entrance Examination (Main)</li>
-    <li><a href="https://jeeadv.ac.in/">
-JEE Advanced </a>– Joint Entrance Examination (Advanced)
+  <ul id="exams">
+    <li><span id="link">  <a href="https://nta.gov.in/exams/neet/">NEET (UG) </a></span>– National Eligibility cum Entrance Test</li>
+    <li><span id="link">JEE Main </span>– Joint Entrance Examination (Main)</li>
+    <li><span id="link"><a href="https://jeeadv.ac.in/">
+JEE Advanced </a></span>– Joint Entrance Examination (Advanced)
 </li>
   </ul>      
- <h3>NEET (UG)</h3>
+ <h3 id="highlightsa">NEET (UG)</h3>
     <p>NEET (UG) is the single mandatory entrance examination for undergraduate medical, dental, and AYUSH courses across India, including prestigious institutions like AIIMS and JIPMER.</p>
    <h4>Courses Offered</h4>
       <p> MBBS, BDS (Dental), BAMS (Ayurveda), BHMS (Homeopathy), BUMS (Unani), BSMS (Siddha), and B.Sc. Nursing.</p>
@@ -101,7 +117,7 @@ JEE Advanced </a>– Joint Entrance Examination (Advanced)
   allowfullscreen>
 </iframe>
 
-      <h3>JEE Main – Joint Entrance Examination (Main)</h3>
+      <h3 id="highlightsa">JEE Main – Joint Entrance Examination (Main)</h3>
    <p>Also administered by the National Testing Agency (NTA), JEE Main is the primary engineering entrance test for admission to NITs, IIITs, and Centrally Funded Technical Institutions (CFTIs). It also serves as the qualifying screening test for JEE Advanced.</p>
    <h4>Papers Conducted</h3>
       <p>Paper 1 is for B.E./B.Tech, Paper 2A is for B.Arch, and Paper 2B is for B.Planning.</p>
@@ -112,16 +128,15 @@ JEE Advanced </a>– Joint Entrance Examination (Advanced)
    <h4>Marking Scheme</h3>
       <p>+4 marks for a correct response and −1 mark for an incorrect response in both MCQs and numerical questions.</p>
     <iframe 
-  width="400" 
-  height="205" 
+  
   src="https://youtube.com/embed/0rX1_8OGIzY?si=aTQ5AVImupg9Fgkh" 
   title="YouTube video player" 
-  frameborder="1" 
+  frameborder="0" 
   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
   allowfullscreen>
 </iframe>
       
-      <h3>JEE Advanced – Joint Entrance Examination (Advanced)</h3>
+      <h3 id="highlightsa">JEE Advanced – Joint Entrance Examination (Advanced)</h3>
    <p>Conducted annually by one of the seven zonal Indian Institutes of Technology (IITs) under the Joint Admission Board, JEE Advanced is the sole gateway to the 23 IITs and several premier research institutes like IISc and IISERs.</p>
     <h4>Primary Qualification</h3>
     <p>Only the top 2,50,000 rank holders (across all categories) from the JEE Main B.E./B.Tech paper are eligible to register.</p>
@@ -144,8 +159,9 @@ JEE Advanced </a>– Joint Entrance Examination (Advanced)
 </iframe>
     </section>
     <section id="compare">
-    <table border="1">
-      <caption>Differenciation OF All Three Exams </caption>
+      <div class="table-wrapper">
+    <table id ="tab">
+      <h2 id="highlightsad">Differenciation OF All Three Exams </>
        <thead>
     <tr>
       <th>FEATURES</th> <!-- Empty top-left corner cell -->
@@ -205,12 +221,16 @@ Exam Mode
      </tr>
   </tbody>
     </table>
+      </div>
     </section>
     <div id="enquiries">
+      <form>
     <label for="enquiries">Need more details? Let us know</label>
-    <br /> <!-- usually not recommended after tou learn css-->
-    <textarea id="enquiries" placeholder ="let us know if anything specific you want to know about us"></textarea>
-</div>
+
+    <textarea id="enquiriesd" placeholder ="let us know if anything specific you want to know about us" required></textarea>
+<button type="submit"id="btn">REQUEST</button>
+    </form>
+    </div>
   </main>
   <footer>
     <ul>
@@ -219,7 +239,7 @@ Exam Mode
         <li> <a href="#compare">Comparison</a></li>
         <li><a href="#enquiries">Enquiries</a></li>
        </ul>
-    <p>&copy; Copyright:- 2026 EXAM PULSE All rights preserved.</p>
+    <p> Copyright&copy; 2026 EXAM PULSE All rights preserved.</p>
  
   </footer>
 </body>
