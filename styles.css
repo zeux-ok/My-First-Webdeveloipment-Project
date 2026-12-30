@@ -132,7 +132,7 @@ form, input{
 form, div{
   padding:0.3rem;
 }
-#btn{
+.btn{
   font-family: "Montserrat", sans-serif;
   max-width:14rem;
   background-color:#0e3a4b;
@@ -159,7 +159,7 @@ button:active, input[type="submit"]:active {
   transform: translateY(0);      /* Presses back down when tapped */
   box-shadow: 0 2px 6px rgba(22, 78, 99, 0.2);
 }
-#link {
+.link {
   color:#0e3a4b;
   font-weight:700;
 }
@@ -172,7 +172,7 @@ h3 {
     border-bottom: 1px solid #dcd8d0;
 }
 iframe{
-  align-item:center;
+  align-items:center;
   width:100%;
   height:auto;
   border-radius:0.5rem;
